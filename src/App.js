@@ -17,7 +17,6 @@ class App extends Component {
     cartList: [],
   }
 
-
   removeAllCartItems = () => {
     this.setState({cartList: []})
   }
